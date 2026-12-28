@@ -4,7 +4,7 @@ description: "開発中に発生した判断をYAML形式で構造的に記録�
 background: "AIネイティブ開発では「なぜその判断をしたか」という経緯が会話の中に埋もれて失われやすい。この経緯をAIが読めるYAML台帳として残し、後から追跡・活用できるようにするために作った。"
 version: "0.6.0.2-PoC"
 nature: "experiment"
-status: "active"
+status: "archived"
 goal: "判断とその棄却理由をDAGで追跡可能な形で記録し、AIコンテキストファイルへの自動同期を維持できる状態を実現する。"
 target_audience: "AIエージェント（Claude Code / Gemini CLI / Codex CLI / GitHub Copilot 等）を使って開発するエンジニア"
 architecture: "Phase 1 PoC（プロンプトレベル実装 / Claude Code skills）"
@@ -14,6 +14,8 @@ last_updated: 2026-07-20
 ---
 
 # UDR — Universal Decision Record
+
+> 📦 **更新終了:** 本リポジトリの更新は終了しました。UDRは [otinori/ai-partner](https://github.com/otinori/ai-partner) の `plugins/udr` に統合済みです。今後の更新・インストールはそちらで行ってください（`/plugin marketplace add otinori/ai-partner` → `/plugin install udr`）。
 
 > ⚠️ **これは実験的プロジェクトです。** Phase 1 PoC（プロンプトレベル実装）段階であり、スキーマ・コマンド体系・配布方式は今後の利用状況次第で破壊的に変更される可能性があります。本番の意思決定記録基盤として重要データを預ける前に、この点をご理解のうえでお試しください。
 
